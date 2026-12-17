@@ -1,0 +1,6 @@
+{
+  "appId": "com.elevenforsure.ilflix",
+  "appName": "iLFLIX",
+  "webDir": "public",
+  "bundledWebRuntime": false
+}
